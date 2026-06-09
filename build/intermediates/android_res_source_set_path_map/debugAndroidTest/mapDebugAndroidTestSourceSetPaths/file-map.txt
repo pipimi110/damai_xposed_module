@@ -1,4 +1,0 @@
-com.popko.damaihook.test.damai_xposed_module-updated_navigation_xml-0 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\generated\updated_navigation_xml\debugAndroidTest
-com.popko.damaihook.test.damai_xposed_module-packageDebugAndroidTestResources-1 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
-com.popko.damaihook.test.damai_xposed_module-packageDebugAndroidTestResources-2 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
-com.popko.damaihook.test.damai_xposed_module-debugAndroidTest-3 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
