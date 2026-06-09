@@ -1,0 +1,51 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:2:1-19:12
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:2:1-19:12
+	package
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:4:5-17:19
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:4:5-17:19
+	android:extractNativeLibs
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:6:9-44
+	android:allowBackup
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:5:9-36
+meta-data#xposedmodule
+ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:8:9-10:36
+	android:value
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:10:13-33
+	android:name
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:9:13-40
+meta-data#xposeddescription
+ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:11:9-13:90
+	android:value
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:13:13-87
+	android:name
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:12:13-45
+meta-data#xposedminversion
+ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:14:9-16:34
+	android:value
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:16:13-31
+	android:name
+		ADDED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml:15:13-44
+uses-sdk
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\AndroidManifest.xml

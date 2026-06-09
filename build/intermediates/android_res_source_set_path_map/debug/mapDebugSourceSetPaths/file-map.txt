@@ -1,0 +1,7 @@
+com.popko.damaihook.damai_xposed_module-pngs-0 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\generated\res\pngs\debug
+com.popko.damaihook.damai_xposed_module-updated_navigation_xml-1 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\generated\updated_navigation_xml\debug
+com.popko.damaihook.damai_xposed_module-packageDebugResources-2 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.popko.damaihook.damai_xposed_module-packageDebugResources-3 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.popko.damaihook.damai_xposed_module-debug-4 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\build\intermediates\merged_res\debug\mergeDebugResources
+com.popko.damaihook.damai_xposed_module-debug-5 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\debug\res
+com.popko.damaihook.damai_xposed_module-main-6 D:\code\MyAndroid\appnium_demo1\damai_xposed_module\src\main\res
